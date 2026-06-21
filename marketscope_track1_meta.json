@@ -1,0 +1,18 @@
+{
+  "model_file": "marketscope_track1_v5_model.pkl",
+  "features_file": "marketscope_track1_v5_features.json",
+  "params_file": "marketscope_track1_v5_params.json",
+  "r2_holdout": 0.5805,
+  "r2_cv3": 0.5716,
+  "n_features": 50,
+  "target": "log1p(overall_review_count)",
+  "n_samples": 33588,
+  "blacklisted_categories": [
+    "Profile Features Limited",
+    "Remote Play on Tablet",
+    "Remote Play on Phone",
+    "Remote Play on TV",
+    "Steam is learning about this game"
+  ],
+  "note": "순수 출시 전 변수 50개. 역인과 카테고리 5개 제외. v4(R2=0.46) 대비 신규 피처 9개 추가."
+}

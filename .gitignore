@@ -1,0 +1,54 @@
+# ── IDE / 에디터 설정 ────────────────────────────────────────
+.claude/
+catboost_info/
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# ── 가상환경 ────────────────────────────────────────────────
+.venv/
+
+# ── Streamlit ───────────────────────────────────────────────
+.streamlit/secrets.toml
+streamlit_log.txt
+streamlit_err.txt
+
+# ── 원본/전처리 데이터 (용량 큰 CSV, 비공개) ─────────────────
+steam-games.csv
+steam_final_analysis.csv
+steam_final_analysis_paid_only.csv
+xgboost_train.csv
+xgboost_test.csv
+df_step3_cleaned.csv
+
+# ── 구버전/실험용 모델 파일 (앱에는 v5/v2만 사용) ──────────────
+# 유지: marketscope_track1_v5_model.pkl, marketscope_track2_v2_model.pkl
+model.pkl
+steam_model.json
+marketscope_v2_model.pkl
+marketscope_v3_model.pkl
+marketscope_v4_global_model.pkl
+marketscope_track2_model.pkl
+marketscope_track2_v3_stage1_model.pkl
+marketscope_track2_v3_stage2_model.pkl
+marketscope_track2_v3_meta_model.pkl
+marketscope_track1_v6_experiment.pkl
+
+# ── 구버전 파라미터/피처 JSON ────────────────────────────────
+# 유지: marketscope_track1_v5_*.json, marketscope_track2_v2_*.json
+marketscope_v2_features.json
+marketscope_v3_features.json
+marketscope_v3_best_params.json
+marketscope_v4_features.json
+marketscope_v4_genre_results.json
+marketscope_track2_meta.json
+marketscope_track2_v3_features_s1.json
+marketscope_track2_v3_features_s2.json
+marketscope_track2_v3_features_meta.json
+marketscope_track2_v3_meta.json
+marketscope_track1_v6_experiment_params.json
+marketscope_track1_v6_experiment_features.json
